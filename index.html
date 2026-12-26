@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Monolito</title>
+  <meta name="theme-color" content="#1d2846">
+  <meta name="description" content="A small planet with the Monolito on it. Build on it, paint it, and meet MINITRON.">
+  <meta name="generator" content="Bureau (Monolito)">
+  <meta property="og:title" content="Monolito">
+  <meta property="og:description" content="A small planet with the Monolito on it. Build on it, paint it, and meet MINITRON.">
+  <meta property="og:site_name" content="Monolito">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en">
+  <link rel="canonical" href="https://monolito.dev/">
+  <meta property="og:url" content="https://monolito.dev/">
+  <meta property="og:image" content="https://monolito.dev/share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="./favicon.ico" sizes="32x32">
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="./touch.png">
+  <link rel="stylesheet" href="./brand/brand.css?v=88b1563b49">
+  <link rel="stylesheet" href="./style.css?v=aabd5497c4">
+  <style>:root { --accent: #e66100; }</style>
+</head>
+<body class="pages">
+  <header class="bar">
+    <a class="mark" href="./"><svg class="slab" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2L9 6.5L7.5 21.5H16.5L15 6.5Z"/></svg>Monolito</a>
+    <nav></nav>
+  </header>
+  <main>
+    <div id="mono" class="mono is-explore">
+<div id="stage" class="stage" aria-hidden="true"></div>
+<header class="mono-top">
+  <button id="back" class="chip mono-back" type="button" aria-label="Back to the planet">← Planet</button>
+  <div class="mono-tools">
+    <button id="mute" class="round" type="button" aria-pressed="false" aria-label="Sound on"></button>
+  </div>
+</header>
+<section class="mono-hero">
+  <h1>Monolito</h1>
+  <p>This planet is yours: build on it, paint it, and meet MINITRON.</p>
+  <div class="mono-actions"><button id="build" class="go" type="button">Make it yours</button></div>
+</section>
+<button id="tag-crane" class="tag" type="button"><span class="tag-dot" aria-hidden="true"></span>Crane</button>
+<button id="tag-minitron" class="tag" type="button"><span class="tag-dot" aria-hidden="true"></span>MINITRON</button>
+<div class="score" aria-live="polite"><b id="score">0</b><span id="goal"></span></div>
+<div id="toast" class="toast" role="status"></div>
+<section id="card" class="card away" aria-labelledby="card-title" inert>
+  <p class="kicker">The crane</p>
+  <h2 id="card-title">Stack the Monolito.</h2>
+  <p id="card-text"></p>
+  <fieldset id="paints" class="paints" role="radiogroup" aria-label="Crane paint"><legend>Paint</legend></fieldset>
+  <button id="go" class="go" type="button">Start stacking</button>
+  <p id="best" class="best"></p>
+</section>
+<section id="builder" class="card builder away" aria-label="Your planet" inert>
+  <div class="builder-head"><p class="kicker">Your planet</p><div class="tabs" role="tablist"><button id="tab-build" role="tab" type="button" aria-selected="true">Build</button><button id="tab-colors" role="tab" type="button" aria-selected="false">Colors</button></div></div>
+  <div id="pane-build">
+  <div id="pieces" class="pieces" role="radiogroup" aria-label="Piece"></div>
+  <fieldset id="build-paints" class="paints" role="radiogroup" aria-label="Paint"><legend>Paint</legend></fieldset>
+  <div class="build-foot"><span id="build-count" class="best"></span><button id="build-clear" class="textbutton" type="button">Start over</button></div>
+  </div>
+  <div id="pane-colors" hidden>
+  <div id="looks" class="looks"></div>
+  <div class="build-foot"><span class="best">kept in this browser</span><button id="look-reset" class="textbutton" type="button">Back to the first colors</button></div>
+  </div>
+</section>
+<p id="hint" class="hint"></p>
+</div>
+<script type="module" src="assets/planet/planet.js?v=b88125a478"></script>
+  </main>
+  <footer class="foot">© 2026 monolito.dev</footer>
+</body>
+</html>
